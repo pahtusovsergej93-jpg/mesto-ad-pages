@@ -8,7 +8,7 @@
     />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-DFyfZ7Os.js"></script>
+    <script type="module" crossorigin src="./assets/index-B9ky_SBa.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Y_uHv_KD.css">
   </head>
   <body class="page">
@@ -44,9 +44,15 @@
         <div class="popup__content">
           <button type="button" class="popup__close"></button>
           <h3 class="popup__title">Редактировать профиль</h3>
-          <form class="popup__form" name="edit-profile">
+          <form class="popup__form" name="edit-profile" novalidate>
             <label class="popup__label">
-              <input required aria-describedby="user-name-error" minlength="2" maxlength="40" pattern="[a-zA-Zа-яА-ЯёЁ \-]+" data-error-message="Разрешены только буквы, пробелы и дефис."
+              <input
+                required
+                aria-describedby="user-name-error"
+                minlength="2"
+                maxlength="40"
+                pattern="[a-zA-Zа-яА-ЯёЁ \-]+"
+                data-error-message="Разрешены только латинские и кириллические буквы, пробелы и дефис."
                 type="text"
                 name="user-name"
                 id="user-name"
@@ -56,7 +62,11 @@
               <span class="popup__error" id="user-name-error" aria-live="polite"></span>
             </label>
             <label class="popup__label">
-              <input required aria-describedby="user-description-error" minlength="2" maxlength="200"
+              <input
+                required
+                aria-describedby="user-description-error"
+                minlength="2"
+                maxlength="200"
                 type="text"
                 name="user-description"
                 id="user-description"
@@ -67,7 +77,8 @@
             </label>
             <button
               type="submit"
-              class="button popup__button"
+              class="button popup__button popup__button_disabled"
+              disabled
             >
               Сохранить
             </button>
@@ -79,9 +90,15 @@
         <div class="popup__content">
           <button type="button" class="popup__close"></button>
           <h3 class="popup__title">Новое место</h3>
-          <form class="popup__form" name="new-place">
+          <form class="popup__form" name="new-place" novalidate>
             <label class="popup__label">
-              <input required aria-describedby="place-name-error" minlength="2" maxlength="30" pattern="[a-zA-Zа-яА-ЯёЁ \-]+" data-error-message="Разрешены только буквы, пробелы и дефис."
+              <input
+                required
+                aria-describedby="place-name-error"
+                minlength="2"
+                maxlength="30"
+                pattern="[a-zA-Zа-яА-ЯёЁ \-]+"
+                data-error-message="Разрешены только латинские и кириллические буквы, пробелы и дефис."
                 type="text"
                 name="place-name"
                 id="place-name"
@@ -91,7 +108,9 @@
               <span class="popup__error" id="place-name-error" aria-live="polite"></span>
             </label>
             <label class="popup__label">
-              <input required aria-describedby="place-link-error" pattern="https?://.+" data-error-message="Укажите ссылку с http:// или https://"
+              <input
+                required
+                aria-describedby="place-link-error"
                 type="url"
                 name="place-link"
                 id="place-link"
@@ -102,7 +121,8 @@
             </label>
             <button
               type="submit"
-              class="button popup__button"
+              class="button popup__button popup__button_disabled"
+              disabled
             >
               Создать
             </button>
@@ -118,15 +138,15 @@
         </div>
       </div>
 
-
-
       <div class="popup popup_type_edit-avatar">
         <div class="popup__content">
           <button type="button" class="popup__close"></button>
           <h3 class="popup__title">Обновить аватар</h3>
-          <form class="popup__form" name="edit-avatar">
+          <form class="popup__form" name="edit-avatar" novalidate>
             <label class="popup__label">
-              <input required aria-describedby="user-avatar-error" pattern="https?://.+" data-error-message="Укажите ссылку с http:// или https://"
+              <input
+                required
+                aria-describedby="user-avatar-error"
                 type="url"
                 name="user-avatar"
                 id="user-avatar"
@@ -137,7 +157,8 @@
             </label>
             <button
               type="submit"
-              class="button popup__button"
+              class="button popup__button popup__button_disabled"
+              disabled
             >
               Сохранить
             </button>
